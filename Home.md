@@ -18,4 +18,5 @@ Running the command with only a votepack will suffice to create a trustee vote.
 `./bigw-voting -v pack.bigw --exportTrusteeVote`
 
 The vote can then be send to a trustee who will load it in the bigw-voting software.  
+Note: The trustee must be part of a network using a votepack which has the trustee voter registered.  
 `loadTrustee <filename>`
