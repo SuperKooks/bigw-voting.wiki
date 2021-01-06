@@ -12,7 +12,7 @@ P3: `./bigw-voting -v pack.bigw -i 1.2.3.4 -p 1.2.3.4`
 
 
 ## Trustee Voting
-A trustee vote can be created using the software so that you do not need to be online during the election. It is important to note however, your vote will no longer remain anonymous and your vote may be altered. Therefore, it is recommended to only send your vote to people you trust.
+A trustee vote can be created using the software so that you do not need to be online during the election. It is important to note however, your vote will no longer remain anonymous and your vote may be altered. Therefore, it is recommended to only send your vote to a person you trust.
 
 Running the command with only a votepack will suffice to create a trustee vote.  
 `./bigw-voting -v pack.bigw --exportTrusteeVote`
